@@ -1,0 +1,46 @@
+# Byte-code files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+.env
+
+# Distribution / build files
+dist/
+build/
+*.egg-info/
+.coverage
+
+# IDE-specific files and directories
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Jupyter Notebook specific files
+.ipynb_checkpoints
+jupyter_http_over_stdio_server.py
+
+# Miscellaneous
+# Logs and database files
+*.log
+*.sqlite
+/site-packages/
+
+# Secrets and configuration files
+config.ini
+settings.json
